@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">25_05_2026_Assignment4_Calculator</string>
+    <string name="display_zero">display_zero</string>
+    <string name="clear">clear</string>
+    <string name="modulus">modulus</string>
+    <string name="back">back</string>
+    <string name="plus">plus</string>
+    <string name="_7">7</string>
+    <string name="_8">8</string>
+    <string name="_9">9</string>
+    <string name="minus">minus</string>
+    <string name="_4">4</string>
+    <string name="_5">5</string>
+    <string name="_6">6</string>
+    <string name="multiply">multiply</string>
+    <string name="_1">1</string>
+    <string name="_2">2</string>
+    <string name="_3">3</string>
+    <string name="divide">divide</string>
+    <string name="double_zero">double_zero</string>
+    <string name="zero">zero</string>
+    <string name="dot">dot</string>
+    <string name="equal">equal</string>
+    <string name="_0">0</string>
+
+</resources>
